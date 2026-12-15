@@ -1,6 +1,6 @@
 <head>
 	<meta charset="utf-8">
-	{% if page.description %}{% assign desc = page.description %}{% elsif page.excerpt %}{% assign desc = page.excerpt | strip_html | normalize_whitespace | truncate: 155 %}{% else %}{% assign desc = site.description | strip | normalize_whitespace %}{% endif %}
+	{% if page.description %}{% assign desc = page.description %}{% elsif page.excerpt %}{% assign desc = page.excerpt | strip_html | normalize_whitespace %}{% if desc.size > 155 %}{% assign desc = desc | truncate: 156, "" | split: " " | pop | join: " " | append: "…" %}{% endif %}{% else %}{% assign desc = site.description | strip | normalize_whitespace %}{% endif %}
 	<title>{% if page.title %}{{page.title}} - {{site.title}}{% else %}{{site.title}}{% endif %}</title>
 
   <!-- Edit site and author settings in `_config.yml` to make the social details your own -->

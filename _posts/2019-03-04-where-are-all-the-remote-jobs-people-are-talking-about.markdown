@@ -18,7 +18,7 @@ Here are just a few of my favorite communities where you can also learn about re
 
 [Remotive.io](https://remotive.io/)
 
-[Workfrom.co](https://workfrom.co/)
+[Workfrom.co](https://web.archive.org/web/20190303025233/https://workfrom.co/)
 
 [Digital Nomads Around the World](https://www.facebook.com/groups/DigitalNomadsAroundTheWorld/)
 
@@ -48,9 +48,9 @@ Here are some of my favorite online learning platforms (I receive no commission 
 [General Assembly](https://dash.generalassemb.ly/)
 
 
-What if you don’t want to leave your current role? You want to be able to work remotely for your current employer. [Remote-how](https://www.remote-how.com/) has a guide just for you. Does your boss want you to become remote work certified? They got you covered as well!
+What if you don’t want to leave your current role? You want to be able to work remotely for your current employer. [Remote-how](https://web.archive.org/web/20190407161802/https://www.remote-how.com/) has a guide just for you. Does your boss want you to become remote work certified? They got you covered as well!
 
-[How To Convince Your Boss, That You Can Work Remotely](https://www.remote-how.com/article/e-book-how-to-convince-your-boss-that-you-can-work-remotely/)
+How To Convince Your Boss, That You Can Work Remotely
 
 I got my career started by asking. It’s crazy to think I was the first employee to ever be remote and I was the executive assistant! Sometimes you have to ask. However, you also have to know the benefits for the company. It cannot be one-sided.
 

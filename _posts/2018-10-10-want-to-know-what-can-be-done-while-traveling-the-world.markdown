@@ -8,7 +8,7 @@ tags: [remote working, business] # add tag
 ---
 
 I left to travel the world with We Roam on January 6, 2017. When I boarded my flight to Buenos Aires, Argentina I knew what countries I would be visiting during the year. I also knew my goals and business objectives.
-* Launch my [Admin to VA Summit](http://www.admintovasummit.com/).
+* Launch my [Admin to VA Summit](https://web.archive.org/web/20180808070442/http://admintovasummit.com/).
 * Release my online pilot course, The Essential Business Model for VAs. (Now renamed: Become A Successful Virtual Assistant)
 * Write my second book. ([Become A Successful Virtual Assistant: Learn the Business Side & Ditch 9 to 5](https://www.amazon.com/Become-Successful-Virtual-Assistant-Business-ebook/dp/B0797C7T78/ref=sr_1_1?ie=UTF8&qid=1520825281&sr=8-1&keywords=become+a+successful+virtual+assistant))
 
@@ -21,7 +21,7 @@ Halfway through the year I wrote an article, [Want To Challenge How Much Work Ca
 Three big goals in a single year was challenging. So much so that it made moving to a different country each month easy and something I looked forward to. The challenges I would face in other countries were often the distractions I needed to get out of my own way.
 
 Here’s the updated list of what I accomplished in 2017:
-2 - The number of launches I created. The [Admin to VA Summit](http://www.admintovasummit.com/) launched in April and the Essential Business Model For VAs online course launched in May. While my new book was finished the launch date wasn’t until January 28, 2018.
+2 - The number of launches I created. The [Admin to VA Summit](https://web.archive.org/web/20180808070442/http://admintovasummit.com/) launched in April and the Essential Business Model For VAs online course launched in May. While my new book was finished the launch date wasn’t until January 28, 2018.
 8 - The number of virtual assistants I had working for me in 2017. I now have three virtual assistants who work with me regularly.
 8 - The number of online classes I taught in four different countries.
 16 - The number of countries I traveled to in 2017.
@@ -29,7 +29,7 @@ Here’s the updated list of what I accomplished in 2017:
 25 - The number of books I read. I read considerably less in the second half of the year since I was writing. I didn’t want to take on another person’s point of view, opinion, tone, or verbiage. I couldn’t possibly add up the number of magazines, articles, and blog posts I read.
 29 - The number of flights I took.
 39 - The number of networking events I attended both virtually and in person.
-65 - The number of articles I wrote for my [blog](http://www.thepva.com/blog) and LinkedIn. A sharp decline during the second half of the year. I was dedicating my writing time to my book instead.
+65 - The number of articles I wrote for my [blog](https://web.archive.org/web/20181013093542/http://www.thepva.com:80/blog/) and LinkedIn. A sharp decline during the second half of the year. I was dedicating my writing time to my book instead.
 88 - The number of consultations given. (Also, a decline from the first half since I wasn't taking on new clients towards the end of the year).
 130 - The number of professional development hours I logged. These were in the form of mastermind classes, coaching calls, and online courses.
 137 - The number of volunteer hours I spent helping others in any way I can. While the majority was online I did my best to volunteer in each country we visited.

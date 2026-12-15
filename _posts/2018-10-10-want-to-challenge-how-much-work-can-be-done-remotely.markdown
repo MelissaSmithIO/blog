@@ -17,7 +17,7 @@ One of the biggest topics when talking about remote working is productivity. Who
 
 In the first six months of  traveling the world, I had already completed two of my three goals for the year. If anyone wants to challenge productivity I welcome it. Below is a glimpse of my first six months working remotely while traveling the world.
 
-2 - The number of launches I created in 2017. My [Admin to VA Summit](http://www.admintovasummit.com/) launched in April and the Essential Business Model For VAs online course launched in May.
+2 - The number of launches I created in 2017. My [Admin to VA Summit](https://web.archive.org/web/20180808070442/http://admintovasummit.com/) launched in April and the Essential Business Model For VAs online course launched in May.
 6 - The number of virtual assistants I’ve used in the first six months. I have two virtual assistants who work with me regularly.
 8 - The number of online classes I taught in four different countries.
 8 - The number of countries I’d been to in the last six months.
@@ -25,11 +25,11 @@ In the first six months of  traveling the world, I had already completed two of 
 11 - The number of vacation days I took. Vacation days are extremely important to a person’s productivity.
 15 - The number of books I read. I couldn’t possibly add up the number of magazines, articles, and blog posts.
 25 - The number of networking events I attended both virtually and in person.
-52 - The number of articles I wrote for my [blog](http://www.thepva.com/blog) and LinkedIn.
+52 - The number of articles I wrote for my [blog](https://web.archive.org/web/20181013093542/http://www.thepva.com:80/blog/) and LinkedIn.
 67 - The number of volunteer hours I spent helping others in any way I can. While the majority has been online I did my best to volunteer in each country we visit.
-68 - The number of consultations I gave. These were through a variety of channels such as phone, [Pluot](http://www.pluot.co/), [Skype](http://www.skype.com/), and [Zoom](http://www.zoom.us/).
+68 - The number of consultations I gave. These were through a variety of channels such as phone, [Pluot](https://web.archive.org/web/20170627050537/https://pluot.co/), [Skype](http://www.skype.com/), and [Zoom](http://www.zoom.us/).
 71 - The number of professional development hours I logged. These were in the form of mastermind classes, coaching calls, and online courses.
-164 - The number of interviews I conducted for my clients and my [Admin to VA Summit](http://www.admintovasummit.com/). Again using channels such as phone, [Pluot](http://www.pluot.co/), [Skype](http://www.skype.com/), and [Zoom](http://www.zoom.us/).
+164 - The number of interviews I conducted for my clients and my [Admin to VA Summit](https://web.archive.org/web/20180808070442/http://admintovasummit.com/). Again using channels such as phone, [Pluot](https://web.archive.org/web/20170627050537/https://pluot.co/), [Skype](http://www.skype.com/), and [Zoom](http://www.zoom.us/).
 1600 - The number of followers I gained in the first six months on my personal blog. (I started with zero).
 205,022 - The number of words I’ve written for my personal daily blog in the first six months.
 
